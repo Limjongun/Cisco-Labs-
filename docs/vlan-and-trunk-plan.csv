@@ -1,0 +1,136 @@
+lab,vlan_id,device,record_type,interface,detail,allowed_vlans,native_vlan
+prak-26-etherchannel,,1,Trunk,Port-channel1,,Platform default,Platform default
+prak-26-etherchannel,,1,Trunk,Port-channel2,,Platform default,Platform default
+prak-26-etherchannel,,1,Trunk,FastEthernet0/1,1 mode active,Platform default,Platform default
+prak-26-etherchannel,,1,Trunk,FastEthernet0/2,1 mode active,Platform default,Platform default
+prak-26-etherchannel,,1,Trunk,FastEthernet0/3,2 mode active,Platform default,Platform default
+prak-26-etherchannel,,1,Trunk,FastEthernet0/4,2 mode active,Platform default,Platform default
+prak-26-etherchannel,,2,Trunk,Port-channel1,,Platform default,Platform default
+prak-26-etherchannel,,2,Trunk,Port-channel3,,Platform default,Platform default
+prak-26-etherchannel,,2,Trunk,FastEthernet0/1,1 mode active,Platform default,Platform default
+prak-26-etherchannel,,2,Trunk,FastEthernet0/2,1 mode active,Platform default,Platform default
+prak-26-etherchannel,,2,Trunk,FastEthernet0/3,3 mode active,Platform default,Platform default
+prak-26-etherchannel,,2,Trunk,FastEthernet0/4,3 mode active,Platform default,Platform default
+prak-26-etherchannel,,3,Trunk,Port-channel2,,Platform default,Platform default
+prak-26-etherchannel,,3,Trunk,Port-channel4,,Platform default,Platform default
+prak-26-etherchannel,,3,Trunk,FastEthernet0/1,2 mode active,Platform default,Platform default
+prak-26-etherchannel,,3,Trunk,FastEthernet0/2,2 mode active,Platform default,Platform default
+prak-26-etherchannel,,3,Trunk,FastEthernet0/3,4 mode active,Platform default,Platform default
+prak-26-etherchannel,,3,Trunk,FastEthernet0/4,4 mode active,Platform default,Platform default
+prak-26-etherchannel,,4,Trunk,Port-channel3,,Platform default,Platform default
+prak-26-etherchannel,,4,Trunk,Port-channel4,,Platform default,Platform default
+prak-26-etherchannel,,4,Trunk,FastEthernet0/1,3 mode active,Platform default,Platform default
+prak-26-etherchannel,,4,Trunk,FastEthernet0/2,3 mode active,Platform default,Platform default
+prak-26-etherchannel,,4,Trunk,FastEthernet0/3,4 mode active,Platform default,Platform default
+prak-26-etherchannel,,4,Trunk,FastEthernet0/4,4 mode active,Platform default,Platform default
+prak14routevlan,10,Router0,Router subinterface,FastEthernet0/0.10,192.168.40.1/24,,
+prak14routevlan,10,Switch7,Access port,FastEthernet0/2,,,
+prak14routevlan,10,Switch7,Switch VLAN database,,STAFF,,
+prak14routevlan,20,Router0,Router subinterface,FastEthernet0/0.20,192.168.50.1/24,,
+prak14routevlan,20,Switch7,Access port,FastEthernet0/3,,,
+prak14routevlan,20,Switch7,Switch VLAN database,,GUEST,,
+prak14routevlan,,Switch7,Trunk,FastEthernet0/1,,Platform default,Platform default
+prak-24-inter-vlan,10,Router0,Router subinterface,FastEthernet0/0.10,192.168.10.1/24,,
+prak-24-inter-vlan,10,Switch0,Access port,FastEthernet0/1,,,
+prak-24-inter-vlan,10,Switch0,Switch VLAN database,,HRD,,
+prak-24-inter-vlan,20,Router0,Router subinterface,FastEthernet0/0.20,192.168.20.1/24,,
+prak-24-inter-vlan,20,Switch0,Access port,FastEthernet0/2,,,
+prak-24-inter-vlan,20,Switch0,Switch VLAN database,,IT,,
+prak-24-inter-vlan,30,Router0,Router subinterface,FastEthernet0/0.30,192.168.30.1/24,,
+prak-24-inter-vlan,30,Switch0,Access port,FastEthernet0/3,,,
+prak-24-inter-vlan,30,Switch0,Switch VLAN database,,SALES,,
+prak-24-inter-vlan,40,Router0,Router subinterface,FastEthernet0/0.40,192.168.40.1/24,,
+prak-24-inter-vlan,40,Switch0,Access port,FastEthernet0/4,,,
+prak-24-inter-vlan,40,Switch0,Switch VLAN database,,AKUNTASI,,
+prak-24-inter-vlan,,Switch0,Trunk,FastEthernet0/24,,Platform default,Platform default
+prak-24-inter-vlan-trunking-vtp,10,Router0,Router subinterface,FastEthernet0/0.10,192.168.10.1/24,,
+prak-24-inter-vlan-trunking-vtp,10,Switch2,Access port,FastEthernet0/1,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch2,Access port,FastEthernet0/2,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch2,Access port,FastEthernet0/3,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch2,Access port,FastEthernet0/4,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch2,Access port,FastEthernet0/5,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch2,Switch VLAN database,,HRD,,
+prak-24-inter-vlan-trunking-vtp,10,Switch4,Access port,FastEthernet0/2,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch4,Access port,FastEthernet0/3,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch4,Access port,FastEthernet0/4,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch4,Access port,FastEthernet0/5,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch4,Access port,FastEthernet0/6,,,
+prak-24-inter-vlan-trunking-vtp,10,Switch4,Switch VLAN database,,VLAN0010,,
+prak-24-inter-vlan-trunking-vtp,20,Router0,Router subinterface,FastEthernet0/0.20,192.168.20.1/24,,
+prak-24-inter-vlan-trunking-vtp,20,Switch2,Access port,FastEthernet0/6,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch2,Access port,FastEthernet0/7,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch2,Access port,FastEthernet0/8,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch2,Access port,FastEthernet0/9,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch2,Access port,FastEthernet0/10,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch2,Switch VLAN database,,IT,,
+prak-24-inter-vlan-trunking-vtp,20,Switch4,Access port,FastEthernet0/7,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch4,Access port,FastEthernet0/8,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch4,Access port,FastEthernet0/9,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch4,Access port,FastEthernet0/10,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch4,Access port,FastEthernet0/11,,,
+prak-24-inter-vlan-trunking-vtp,20,Switch4,Switch VLAN database,,VLAN0020,,
+prak-24-inter-vlan-trunking-vtp,29,Switch4,Switch VLAN database,,VLAN0029,,
+prak-24-inter-vlan-trunking-vtp,30,Router0,Router subinterface,FastEthernet0/0.30,192.168.30.1/24,,
+prak-24-inter-vlan-trunking-vtp,30,Switch2,Access port,FastEthernet0/11,,,
+prak-24-inter-vlan-trunking-vtp,30,Switch2,Access port,FastEthernet0/12,,,
+prak-24-inter-vlan-trunking-vtp,30,Switch2,Access port,FastEthernet0/13,,,
+prak-24-inter-vlan-trunking-vtp,30,Switch2,Access port,FastEthernet0/14,,,
+prak-24-inter-vlan-trunking-vtp,30,Switch2,Access port,FastEthernet0/15,,,
+prak-24-inter-vlan-trunking-vtp,30,Switch2,Switch VLAN database,,SALES,,
+prak-24-inter-vlan-trunking-vtp,30,Switch4,Switch VLAN database,,VLAN0030,,
+prak-24-inter-vlan-trunking-vtp,40,Router0,Router subinterface,FastEthernet0/0.40,192.168.40.1/24,,
+prak-24-inter-vlan-trunking-vtp,40,Switch2,Access port,FastEthernet0/16,,,
+prak-24-inter-vlan-trunking-vtp,40,Switch2,Access port,FastEthernet0/17,,,
+prak-24-inter-vlan-trunking-vtp,40,Switch2,Access port,FastEthernet0/18,,,
+prak-24-inter-vlan-trunking-vtp,40,Switch2,Access port,FastEthernet0/19,,,
+prak-24-inter-vlan-trunking-vtp,40,Switch2,Access port,FastEthernet0/20,,,
+prak-24-inter-vlan-trunking-vtp,40,Switch2,Switch VLAN database,,akuntasi,,
+prak-24-inter-vlan-trunking-vtp,40,Switch4,Switch VLAN database,,VLAN0040,,
+prak-24-inter-vlan-trunking-vtp,,Switch2,Trunk,FastEthernet0/21,,Platform default,Platform default
+prak-24-inter-vlan-trunking-vtp,,Switch2,Trunk,FastEthernet0/22,,Platform default,Platform default
+prak-24-inter-vlan-trunking-vtp,,Switch2,Trunk,FastEthernet0/23,,Platform default,Platform default
+prak-24-inter-vlan-trunking-vtp,,Switch2,Trunk,FastEthernet0/24,,Platform default,Platform default
+prak-24-inter-vlan-trunking-vtp,,Switch4,Trunk,FastEthernet0/1,,Platform default,Platform default
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,Router0,Router subinterface,FastEthernet0/0.10,192.168.10.1/24,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW1,Access port,FastEthernet0/1,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW1,Access port,FastEthernet0/2,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW1,Access port,FastEthernet0/3,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW1,Access port,FastEthernet0/4,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW1,Access port,FastEthernet0/5,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW1,Switch VLAN database,,HRD,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW2,Access port,FastEthernet0/2,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW2,Access port,FastEthernet0/3,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW2,Access port,FastEthernet0/4,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW2,Access port,FastEthernet0/5,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW2,Access port,FastEthernet0/6,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW2,Switch VLAN database,,VLAN0010,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW3,Access port,FastEthernet0/2,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,10,SW3,Switch VLAN database,,VLAN0010,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,Router0,Router subinterface,FastEthernet0/0.20,192.168.20.1/24,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW1,Access port,FastEthernet0/6,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW1,Access port,FastEthernet0/7,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW1,Access port,FastEthernet0/8,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW1,Access port,FastEthernet0/9,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW1,Access port,FastEthernet0/10,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW1,Switch VLAN database,,IT,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW2,Access port,FastEthernet0/7,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW2,Access port,FastEthernet0/8,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW2,Access port,FastEthernet0/9,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW2,Access port,FastEthernet0/10,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW2,Access port,FastEthernet0/11,,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW2,Switch VLAN database,,VLAN0020,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,20,SW3,Switch VLAN database,,VLAN0020,,
+prak-24-inter-vlan-trunking-dhcp-server-vtp,,SW1,Trunk,FastEthernet0/22,,Platform default,Platform default
+prak-24-inter-vlan-trunking-dhcp-server-vtp,,SW1,Trunk,FastEthernet0/23,,Platform default,Platform default
+prak-24-inter-vlan-trunking-dhcp-server-vtp,,SW1,Trunk,FastEthernet0/24,,Platform default,Platform default
+prak-24-inter-vlan-trunking-dhcp-server-vtp,,SW2,Trunk,FastEthernet0/1,,Platform default,Platform default
+prak-24-inter-vlan-trunking-dhcp-server-vtp,,SW3,Trunk,FastEthernet0/1,,Platform default,Platform default
+prak13vlan,10,Router0,Router subinterface,FastEthernet0/0.10,192.168.10.1/24,,
+prak13vlan,10,Switch0,Access port,FastEthernet0/1,,,
+prak13vlan,10,Switch0,Access port,FastEthernet0/2,,,
+prak13vlan,10,Switch0,Switch VLAN database,,STAFF,,
+prak13vlan,20,Router0,Router subinterface,FastEthernet0/0.20,192.168.20.1/24,,
+prak13vlan,20,Switch0,Access port,FastEthernet0/3,,,
+prak13vlan,20,Switch0,Switch VLAN database,,GUEST,,
+prak13vlan,,Switch0,Trunk,FastEthernet0/1,,Platform default,Platform default
+prak13vlan,,Switch0,Trunk,FastEthernet0/24,,Platform default,Platform default

@@ -4,6 +4,8 @@ Cisco Packet Tracer labs for routing and switching practice.
 
 ## Lab index
 
+[Topology, IPv4 address plans, and VLAN documentation](docs/README.md) · [IPv4 CSV](docs/ipv4-address-plan.csv) · [VLAN and trunk CSV](docs/vlan-and-trunk-plan.csv)
+
 Open the linked `.pkt` files in Cisco Packet Tracer. The saved files report Packet Tracer 8.2.2.
 
 ### Routing

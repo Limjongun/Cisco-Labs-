@@ -1,0 +1,443 @@
+lab,device,interface,ipv4,prefix,subnet,gateway,source,role
+prak-25-hsrp,PC0,FastEthernet0,192.168.1.10,24,192.168.1.0/24,192.168.1.254,Saved device port,Static
+prak-25-hsrp,PC1,FastEthernet0,192.168.1.20,24,192.168.1.0/24,192.168.1.254,Saved device port,Static
+prak-25-hsrp,Router0,FastEthernet0/0,192.168.1.1,24,192.168.1.0/24,,IOS running-config,
+prak-25-hsrp,Router0,FastEthernet0/0,192.168.1.254,24,192.168.1.0/24,,IOS running-config,HSRP virtual IP
+prak-25-hsrp,Router1,FastEthernet0/0,192.168.1.2,24,192.168.1.0/24,,IOS running-config,
+prak-25-hsrp,Router1,FastEthernet0/0,192.168.1.254,24,192.168.1.0/24,,IOS running-config,HSRP virtual IP
+prak-18-eigrp,PC0,FastEthernet0,192.168.10.2,24,192.168.10.0/24,192.168.10.1,Saved device port,Static
+prak-18-eigrp,PC1,FastEthernet0,192.168.11.2,24,192.168.11.0/24,192.168.11.1,Saved device port,Static
+prak-18-eigrp,PC2,FastEthernet0,192.168.12.2,24,192.168.12.0/24,192.168.12.1,Saved device port,Static
+prak-18-eigrp,R1,FastEthernet0/0,192.168.10.1,24,192.168.10.0/24,,IOS running-config,
+prak-18-eigrp,R1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak-18-eigrp,R1,Serial3/0,13.13.13.1,30,13.13.13.0/30,,IOS running-config,
+prak-18-eigrp,R2,FastEthernet0/0,192.168.11.1,24,192.168.11.0/24,,IOS running-config,
+prak-18-eigrp,R2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak-18-eigrp,R2,Serial3/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak-18-eigrp,R3,FastEthernet0/0,192.168.12.1,24,192.168.12.0/24,,IOS running-config,
+prak-18-eigrp,R3,Serial2/0,13.13.13.2,30,13.13.13.0/30,,IOS running-config,
+prak-18-eigrp,R3,Serial3/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak12ospf,Laptop0,Wireless adapter,169.254.213.21,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop1,Wireless adapter,169.254.21.204,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop2,Wireless adapter,169.254.218.202,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop3,Wireless adapter,169.254.153.180,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop4,Wireless adapter,169.254.98.39,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop5,Wireless adapter,169.254.113.192,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop6,Wireless adapter,169.254.9.214,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop7,Wireless adapter,169.254.107.110,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop8,FastEthernet0,169.254.40.184,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop9,Wireless adapter,169.254.220.129,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Laptop10,Wireless adapter,169.254.140.48,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC0,FastEthernet0,169.254.26.73,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC1,FastEthernet0,169.254.230.9,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC2,FastEthernet0,169.254.185.229,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC3,FastEthernet0,169.254.134.6,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC4,FastEthernet0,169.254.167.73,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC5,FastEthernet0,169.254.237.90,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC6,FastEthernet0,169.254.190.60,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC7,FastEthernet0,169.254.25.130,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC8,FastEthernet0,169.254.206.224,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC9,FastEthernet0,169.254.220.21,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC10,FastEthernet0,169.254.26.1,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC11,FastEthernet0,169.254.126.61,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC12,FastEthernet0,169.254.83.44,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC13,FastEthernet0,169.254.211.93,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,PC14,FastEthernet0,169.254.179.94,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Printer0,FastEthernet0,169.254.212.220,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,R1,FastEthernet0/0,192.168.10.1,24,192.168.10.0/24,,IOS running-config,
+prak12ospf,R1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak12ospf,R1,Serial3/0,13.13.13.1,30,13.13.13.0/30,,IOS running-config,
+prak12ospf,R1,Serial6/0,14.14.14.1,30,14.14.14.0/30,,IOS running-config,
+prak12ospf,R1,Serial7/0,15.15.15.1,30,15.15.15.0/30,,IOS running-config,
+prak12ospf,R1,Serial8/0,16.16.16.1,30,16.16.16.0/30,,IOS running-config,
+prak12ospf,R2,FastEthernet0/0,192.168.11.1,24,192.168.11.0/24,,IOS running-config,
+prak12ospf,R2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak12ospf,R2,Serial3/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak12ospf,R2,Serial6/0,24.24.24.1,30,24.24.24.0/30,,IOS running-config,
+prak12ospf,R2,Serial7/0,27.27.27.1,30,27.27.27.0/30,,IOS running-config,
+prak12ospf,R2,Serial8/0,28.28.28.1,30,28.28.28.0/30,,IOS running-config,
+prak12ospf,R3,FastEthernet0/0,192.168.12.1,24,192.168.12.0/24,,IOS running-config,
+prak12ospf,R3,FastEthernet1/0,192.168.21.1,24,192.168.21.0/24,,IOS running-config,
+prak12ospf,R3,Serial2/0,13.13.13.2,30,13.13.13.0/30,,IOS running-config,
+prak12ospf,R3,Serial3/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak12ospf,R4,FastEthernet0/0,192.168.14.1,24,192.168.14.0/24,,IOS running-config,
+prak12ospf,R4,FastEthernet1/0,192.168.24.1,24,192.168.24.0/24,,IOS running-config,
+prak12ospf,R4,Serial2/0,14.14.14.2,30,14.14.14.0/30,,IOS running-config,
+prak12ospf,R4,Serial3/0,24.24.24.2,30,24.24.24.0/30,,IOS running-config,
+prak12ospf,R5,FastEthernet0/0,192.168.15.1,24,192.168.15.0/24,,IOS running-config,
+prak12ospf,R5,FastEthernet1/0,192.168.16.1,24,192.168.16.0/24,,IOS running-config,
+prak12ospf,R5,Serial2/0,15.15.15.2,30,15.15.15.0/30,,IOS running-config,
+prak12ospf,R6,FastEthernet0/0,192.168.17.1,24,192.168.17.0/24,,IOS running-config,
+prak12ospf,R6,FastEthernet1/0,192.168.18.1,24,192.168.18.0/24,,IOS running-config,
+prak12ospf,R6,Serial2/0,16.16.16.2,30,16.16.16.0/30,,IOS running-config,
+prak12ospf,R7,FastEthernet0/0,192.168.19.1,24,192.168.19.0/24,,IOS running-config,
+prak12ospf,R7,Serial2/0,27.27.27.2,30,27.27.27.0/30,,IOS running-config,
+prak12ospf,R8,FastEthernet0/0,192.168.20.1,24,192.168.20.0/24,,IOS running-config,
+prak12ospf,R8,Serial2/0,28.28.28.2,30,28.28.28.0/30,,IOS running-config,
+prak12ospf,Server0,FastEthernet0,169.254.12.69,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Server1,FastEthernet0,169.254.103.93,16,169.254.0.0/16,,Saved device port,Static
+prak12ospf,Wireless Router0,LAN,192.168.21.2,24,192.168.21.0/24,,Saved device settings,
+prak12ospf,Wireless Router1,LAN,192.168.24.2,24,192.168.24.0/24,,Saved device settings,
+prak12ospf,Wireless Router0,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak12ospf,Wireless Router1,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak-20-metric-ospf,R1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak-20-metric-ospf,R1,Serial3/0,14.14.14.1,30,14.14.14.0/30,,IOS running-config,
+prak-20-metric-ospf,R2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak-20-metric-ospf,R2,Serial3/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak-20-metric-ospf,R3,Serial2/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak-20-metric-ospf,R3,Serial3/0,34.34.34.1,30,34.34.34.0/30,,IOS running-config,
+prak-20-metric-ospf,R4,Serial2/0,14.14.14.2,30,14.14.14.0/30,,IOS running-config,
+prak-20-metric-ospf,R4,Serial3/0,34.34.34.2,30,34.34.34.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R1,Serial3/0,14.14.14.1,30,14.14.14.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R1,Serial6/0,125.125.125.1,30,125.125.125.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R2,Serial2/0,25.25.25.1,30,25.25.25.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R2,Serial3/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R2,Serial6/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R3,Serial2/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R3,Serial3/0,34.34.34.1,30,34.34.34.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R3,Serial6/0,36.36.36.1,30,36.36.36.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R4,Serial2/0,14.14.14.2,30,14.14.14.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R4,Serial3/0,34.34.34.2,30,34.34.34.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R4,Serial6/0,41.41.41.1,30,41.41.41.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R4,Serial7/0,49.49.49.1,30,49.49.49.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R4,Serial8/0,40.40.40.1,30,40.40.40.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R5,Serial2/0,25.25.25.2,30,25.25.25.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R5,Serial3/0,56.56.56.1,30,56.56.56.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R5,Serial6/0,57.57.57.1,30,57.57.57.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R6,Serial2/0,56.56.56.2,30,56.56.56.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R6,Serial3/0,68.68.68.1,30,68.68.68.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R6,Serial6/0,66.66.66.1,30,66.66.66.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R7,Serial2/0,57.57.57.2,30,57.57.57.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R7,Serial3/0,78.78.78.1,30,78.78.78.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R7,Serial6/0,79.79.79.1,30,79.79.79.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R8,Serial2/0,68.68.68.2,30,68.68.68.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R8,Serial3/0,78.78.78.2,30,78.78.78.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R8,Serial6/0,82.82.82.1,30,82.82.82.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R8,Serial7/0,81.81.81.1,30,81.81.81.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R8,Serial8/0,80.80.80.1,30,80.80.80.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R9,Serial2/0,79.79.79.2,30,79.79.79.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R10,Serial2/0,80.80.80.1,30,80.80.80.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R10,Serial3/0,105.105.105.1,30,105.105.105.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R12,Serial2/0,82.82.82.2,30,82.82.82.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R12,Serial3/0,214.214.214.1,30,214.214.214.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R13,Serial2/0,113.113.113.2,30,113.113.113.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R13,Serial3/0,135.135.135.1,30,135.135.135.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R13,Serial6/0,27.27.27.1,30,27.27.27.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R14,Serial2/0,214.214.214.2,30,214.214.214.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R14,Serial3/0,27.27.27.2,30,27.27.27.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R15,Serial2/0,105.105.105.2,30,105.105.105.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R15,Serial3/0,135.135.135.2,30,135.135.135.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R16,Serial2/0,36.36.36.2,30,36.36.36.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R16,Serial3/0,67.67.67.1,30,67.67.67.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R16,Serial6/0,68.68.68.1,30,68.68.68.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R17,Serial2/0,67.67.67.2,8,67.0.0.0/8,,IOS running-config,
+prak-21-metric-ospf-multi-area,R18,Serial2/0,68.68.68.2,30,68.68.68.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R19,Serial2/0,49.49.49.2,30,49.49.49.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R19,Serial3/0,29.29.29.1,30,29.29.29.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R20,Serial2/0,40.40.40.2,30,40.40.40.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R21,Serial2/0,41.41.41.2,30,41.41.41.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R21,Serial3/0,212.212.212.1,30,212.212.212.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R22,Serial2/0,29.29.29.2,30,29.29.29.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R22,Serial3/0,212.212.212.2,30,212.212.212.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R22,Serial6/0,55.55.55.1,30,55.55.55.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R22,Serial7/0,46.46.46.1,30,46.46.46.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R23,Serial2/0,55.55.55.2,30,55.55.55.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R24,Serial2/0,46.46.46.2,30,46.46.46.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R25,Serial2/0,125.125.125.2,30,125.125.125.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,R26,Serial2/0,66.66.66.2,30,66.66.66.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,Router11,Serial2/0,81.81.81.2,30,81.81.81.0/30,,IOS running-config,
+prak-21-metric-ospf-multi-area,Router11,Serial3/0,113.113.113.1,30,113.113.113.0/30,,IOS running-config,
+prak-22-ospf-multi-area,1,FastEthernet0/0,192.168.11.1,24,192.168.11.0/24,,IOS running-config,
+prak-22-ospf-multi-area,1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak-22-ospf-multi-area,2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak-22-ospf-multi-area,2,Serial3/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak-22-ospf-multi-area,3,Serial2/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak-22-ospf-multi-area,3,Serial3/0,34.34.34.1,30,34.34.34.0/30,,IOS running-config,
+prak-22-ospf-multi-area,4,FastEthernet0/0,192.168.12.1,24,192.168.12.0/24,,IOS running-config,
+prak-22-ospf-multi-area,4,Serial2/0,34.34.34.2,30,34.34.34.0/30,,IOS running-config,
+prak-22-ospf-multi-area,PC0,FastEthernet0,192.168.11.2,24,192.168.11.0/24,192.168.11.1,Saved device port,Static
+prak-22-ospf-multi-area,PC1,FastEthernet0,192.168.12.2,24,192.168.12.0/24,192.168.12.1,Saved device port,Static
+prak-23-ospf-multi-area-1-2-3,1,Serial2/0,13.13.13.1,30,13.13.13.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,1,Serial3/0,14.14.14.1,30,14.14.14.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,1,Serial6/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,1,Serial7/0,16.16.16.1,30,16.16.16.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,1,Serial8/0,15.15.15.1,30,15.15.15.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,2,Serial3/0,27.27.27.1,30,27.27.27.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,3,Serial2/0,38.38.38.1,30,38.38.38.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,3,Serial3/0,13.13.13.2,30,13.13.13.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,4,Serial2/0,48.48.48.2,30,48.48.48.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,4,Serial3/0,14.14.14.2,30,14.14.14.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,4,Serial6/0,84.84.84.1,30,84.84.84.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,5,Serial2/0,15.15.15.2,30,15.15.15.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,5,Serial3/0,50.50.50.1,30,50.50.50.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,6,Serial2/0,16.16.16.2,30,16.16.16.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,6,Serial3/0,67.67.67.1,30,67.67.67.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,7,Serial2/0,67.67.67.2,30,67.67.67.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,7,Serial3/0,27.27.27.2,30,27.27.27.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,8,Serial2/0,48.48.48.1,30,48.48.48.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,8,Serial3/0,38.38.38.2,30,38.38.38.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,8,Serial6/0,83.83.83.2,30,83.83.83.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,8,Serial7/0,82.82.82.2,30,82.82.82.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,14,Serial2/0,84.84.84.2,30,84.84.84.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,14,Serial3/0,89.89.89.1,30,89.89.89.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,15,Serial2/0,89.89.89.2,30,89.89.89.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,Router10,Serial2/0,50.50.50.2,30,50.50.50.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,Router10,Serial3/0,11.11.11.1,30,11.11.11.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,Router11,Serial2/0,11.11.11.2,30,11.11.11.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,Router12,Serial2/0,82.82.82.1,30,82.82.82.0/30,,IOS running-config,
+prak-23-ospf-multi-area-1-2-3,Router13,Serial2/0,83.83.83.1,30,83.83.83.0/30,,IOS running-config,
+prak-19-ospf,PC0,FastEthernet0,192.168.11.2,24,192.168.11.0/24,192.168.11.1,Saved device port,Static
+prak-19-ospf,PC1,FastEthernet0,192.168.12.2,24,192.168.12.0/24,192.168.12.1,Saved device port,Static
+prak-19-ospf,PC2,FastEthernet0,192.168.13.2,24,192.168.13.0/24,192.168.13.1,Saved device port,Static
+prak-19-ospf,PC3,FastEthernet0,192.168.14.2,24,192.168.14.0/24,192.168.14.1,Saved device port,Static
+prak-19-ospf,PC4,FastEthernet0,192.168.15.2,24,192.168.15.0/24,192.168.15.1,Saved device port,Static
+prak-19-ospf,R1,FastEthernet0/0,192.168.11.1,24,192.168.11.0/24,,IOS running-config,
+prak-19-ospf,R1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak-19-ospf,R2,FastEthernet0/0,192.168.12.1,24,192.168.12.0/24,,IOS running-config,
+prak-19-ospf,R2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak-19-ospf,R2,Serial3/0,24.24.24.1,30,24.24.24.0/30,,IOS running-config,
+prak-19-ospf,R2,Serial6/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak-19-ospf,R3,FastEthernet0/0,192.168.13.1,24,192.168.13.0/24,,IOS running-config,
+prak-19-ospf,R3,Serial2/0,34.34.34.1,30,34.34.34.0/30,,IOS running-config,
+prak-19-ospf,R3,Serial3/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak-19-ospf,R3,Serial6/0,35.35.35.1,30,35.35.35.0/30,,IOS running-config,
+prak-19-ospf,R4,FastEthernet0/0,192.168.14.1,24,192.168.14.0/24,,IOS running-config,
+prak-19-ospf,R4,Serial2/0,24.24.24.2,30,24.24.24.0/30,,IOS running-config,
+prak-19-ospf,R4,Serial3/0,34.34.34.2,30,34.34.34.0/30,,IOS running-config,
+prak-19-ospf,R5,FastEthernet0/0,192.168.15.1,24,192.168.15.0/24,,IOS running-config,
+prak-19-ospf,R5,Serial2/0,35.35.35.1,30,35.35.35.0/30,,IOS running-config,
+prak-17-rip,PC0,FastEthernet0,192.168.10.2,24,192.168.10.0/24,192.168.10.1,Saved device port,Static
+prak-17-rip,PC1,FastEthernet0,192.168.11.2,24,192.168.11.0/24,192.168.11.1,Saved device port,Static
+prak-17-rip,PC2,FastEthernet0,192.168.12.2,24,192.168.12.0/24,192.168.12.1,Saved device port,Static
+prak-17-rip,R1,FastEthernet0/0,192.168.10.1,24,192.168.10.0/24,,IOS running-config,
+prak-17-rip,R1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak-17-rip,R1,Serial3/0,13.13.13.1,30,13.13.13.0/30,,IOS running-config,
+prak-17-rip,R2,FastEthernet0/0,192.168.11.1,24,192.168.11.0/24,,IOS running-config,
+prak-17-rip,R2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak-17-rip,R2,Serial3/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak-17-rip,R3,FastEthernet0/0,192.168.12.1,24,192.168.12.0/24,,IOS running-config,
+prak-17-rip,R3,Serial2/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak-17-rip,R3,Serial3/0,13.13.13.2,30,13.13.13.0/30,,IOS running-config,
+prak-25-loop,1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak-25-loop,1,Serial3/0,13.13.13.1,30,13.13.13.0/30,,IOS running-config,
+prak-25-loop,2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak-25-loop,2,Serial3/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak-25-loop,3,Serial2/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak-25-loop,3,Serial3/0,13.13.13.2,30,13.13.13.0/30,,IOS running-config,
+prak15-wireless-rip,R1,FastEthernet0/0,192.168.10.1,24,192.168.10.0/24,,IOS running-config,
+prak15-wireless-rip,R1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak15-wireless-rip,R1,Serial3/0,13.13.13.1,30,13.13.13.0/30,,IOS running-config,
+prak15-wireless-rip,R2,FastEthernet0/0,192.168.11.1,24,192.168.11.0/24,,IOS running-config,
+prak15-wireless-rip,R2,Serial2/0,24.24.24.1,30,24.24.24.0/30,,IOS running-config,
+prak15-wireless-rip,R2,Serial3/0,25.25.25.1,30,25.25.25.0/30,,IOS running-config,
+prak15-wireless-rip,R2,Serial6/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak15-wireless-rip,R2,Serial7/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak15-wireless-rip,R3,FastEthernet0/0,192.168.12.1,24,192.168.12.0/24,,IOS running-config,
+prak15-wireless-rip,R3,Serial2/0,13.13.13.2,30,13.13.13.0/30,,IOS running-config,
+prak15-wireless-rip,R3,Serial3/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak15-wireless-rip,R4,FastEthernet0/0,192.168.13.1,24,192.168.13.0/24,,IOS running-config,
+prak15-wireless-rip,R4,Serial2/0,24.24.24.2,30,24.24.24.0/30,,IOS running-config,
+prak15-wireless-rip,R4,Serial3/0,45.45.45.2,30,45.45.45.0/30,,IOS running-config,
+prak15-wireless-rip,R4,Serial6/0,46.46.46.1,30,46.46.46.0/30,,IOS running-config,
+prak15-wireless-rip,R5,FastEthernet0/0,192.168.14.1,24,192.168.14.0/24,,IOS running-config,
+prak15-wireless-rip,R5,Serial2/0,25.25.25.2,30,25.25.25.0/30,,IOS running-config,
+prak15-wireless-rip,R5,Serial3/0,45.45.45.2,30,45.45.45.0/30,,IOS running-config,
+prak15-wireless-rip,R6,FastEthernet0/0,192.168.15.1,24,192.168.15.0/24,,IOS running-config,
+prak15-wireless-rip,R6,Serial2/0,46.46.46.2,30,46.46.46.0/30,,IOS running-config,
+prak15-wireless-rip,Wireless Router0,LAN,192.168.10.2,24,192.168.10.0/24,,Saved device settings,
+prak15-wireless-rip,Wireless Router1,LAN,192.168.12.2,24,192.168.12.0/24,,Saved device settings,
+prak15-wireless-rip,Wireless Router2,LAN,192.168.13.2,24,192.168.13.0/24,,Saved device settings,
+prak15-wireless-rip,Wireless Router3,LAN,192.168.15.2,24,192.168.15.0/24,,Saved device settings,
+prak15-wireless-rip,Wireless Router4,LAN,192.168.14.2,24,192.168.14.0/24,,Saved device settings,
+prak15-wireless-rip,Wireless Router5,LAN,192.168.11.2,24,192.168.11.0/24,,Saved device settings,
+prak15-wireless-rip,Laptop0,Wireless adapter,,,,192.168.10.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak15-wireless-rip,Laptop1,Wireless adapter,,,,192.168.12.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak15-wireless-rip,Laptop2,Wireless adapter,,,,192.168.11.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak15-wireless-rip,Wireless Router0,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak15-wireless-rip,Wireless Router1,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak15-wireless-rip,Wireless Router2,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak15-wireless-rip,Wireless Router3,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak15-wireless-rip,Wireless Router4,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak15-wireless-rip,Wireless Router5,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,R1,FastEthernet0/0,192.168.10.1,24,192.168.10.0/24,,IOS running-config,
+prak16-wireless-rip,R1,FastEthernet1/0,192.168.11.1,24,192.168.11.0/24,,IOS running-config,
+prak16-wireless-rip,R1,Serial2/0,13.13.13.1,30,13.13.13.0/30,,IOS running-config,
+prak16-wireless-rip,R1,Serial3/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak16-wireless-rip,R2,FastEthernet0/0,192.168.12.1,24,192.168.12.0/24,,IOS running-config,
+prak16-wireless-rip,R2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak16-wireless-rip,R2,Serial3/0,24.24.24.1,30,24.24.24.0/30,,IOS running-config,
+prak16-wireless-rip,R3,FastEthernet0/0,192.168.13.1,24,192.168.13.0/24,,IOS running-config,
+prak16-wireless-rip,R3,Serial2/0,13.13.13.2,30,13.13.13.0/30,,IOS running-config,
+prak16-wireless-rip,R3,Serial3/0,34.34.34.1,30,34.34.34.0/30,,IOS running-config,
+prak16-wireless-rip,R3,Serial6/0,35.35.35.1,30,35.35.35.0/30,,IOS running-config,
+prak16-wireless-rip,R4,FastEthernet0/0,192.168.14.1,24,192.168.14.0/24,,IOS running-config,
+prak16-wireless-rip,R4,FastEthernet1/0,192.168.15.1,24,192.168.15.0/24,,IOS running-config,
+prak16-wireless-rip,R4,Serial2/0,24.24.24.2,30,24.24.24.0/30,,IOS running-config,
+prak16-wireless-rip,R4,Serial3/0,34.34.34.2,30,34.34.34.0/30,,IOS running-config,
+prak16-wireless-rip,R4,Serial6/0,47.47.47.1,30,47.47.47.0/30,,IOS running-config,
+prak16-wireless-rip,R4,Serial8/0,46.46.46.1,30,46.46.46.0/30,,IOS running-config,
+prak16-wireless-rip,R5,FastEthernet0/0,192.168.16.1,24,192.168.16.0/24,,IOS running-config,
+prak16-wireless-rip,R5,Serial3/0,57.57.57.1,30,57.57.57.0/30,,IOS running-config,
+prak16-wireless-rip,R5,Serial6/0,35.35.35.2,30,35.35.35.0/30,,IOS running-config,
+prak16-wireless-rip,R6,FastEthernet0/0,192.168.17.1,24,192.168.17.0/24,,IOS running-config,
+prak16-wireless-rip,R6,Serial2/0,46.46.46.2,30,46.46.46.0/30,,IOS running-config,
+prak16-wireless-rip,R6,Serial3/0,68.68.68.1,30,68.68.68.0/30,,IOS running-config,
+prak16-wireless-rip,R7,FastEthernet0/0,192.168.18.1,24,192.168.18.0/24,,IOS running-config,
+prak16-wireless-rip,R7,Serial2/0,47.47.47.2,30,47.47.47.0/30,,IOS running-config,
+prak16-wireless-rip,R7,Serial3/0,57.57.57.2,30,57.57.57.0/30,,IOS running-config,
+prak16-wireless-rip,R7,Serial6/0,78.78.78.1,30,78.78.78.0/30,,IOS running-config,
+prak16-wireless-rip,R8,FastEthernet0/0,192.168.19.1,24,192.168.19.0/24,,IOS running-config,
+prak16-wireless-rip,R8,Serial2/0,68.68.68.2,30,68.68.68.0/30,,IOS running-config,
+prak16-wireless-rip,R8,Serial3/0,78.78.78.2,30,78.78.78.0/30,,IOS running-config,
+prak16-wireless-rip,Wireless Router0,LAN,192.168.19.2,24,192.168.19.0/24,,Saved device settings,
+prak16-wireless-rip,Wireless Router1,LAN,192.168.18.2,24,192.168.18.0/24,,Saved device settings,
+prak16-wireless-rip,Laptop0,Wireless adapter,,,,192.168.18.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,Laptop1,Wireless adapter,,,,192.168.19.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC0,FastEthernet0,,,,192.168.10.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC1,FastEthernet0,,,,192.168.10.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC2,FastEthernet0,,,,192.168.11.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC3,FastEthernet0,,,,192.168.12.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC4,FastEthernet0,,,,192.168.12.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC6,FastEthernet0,,,,192.168.17.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC7,FastEthernet0,,,,192.168.17.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC8,FastEthernet0,,,,192.168.16.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC9,FastEthernet0,,,,192.168.16.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,PC10,FastEthernet0,,,,192.168.13.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,Server0,FastEthernet0,,,,192.168.14.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,Server1,FastEthernet0,,,,192.168.15.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,Wireless Router0,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak16-wireless-rip,Wireless Router1,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak-27-acces-control-list,PC0,FastEthernet0,192.168.11.2,24,192.168.11.0/24,192.168.11.1,Saved device port,Static
+prak-27-acces-control-list,PC1,FastEthernet0,192.168.12.2,24,192.168.12.0/24,192.168.12.1,Saved device port,Static
+prak-27-acces-control-list,PC3,FastEthernet0,192.168.13.2,24,192.168.13.0/24,192.168.13.1,Saved device port,Static
+prak-27-acces-control-list,Router0,FastEthernet0/0,192.168.11.1,24,192.168.11.0/24,,IOS running-config,
+prak-27-acces-control-list,Router0,FastEthernet1/0,192.168.12.1,24,192.168.12.0/24,,IOS running-config,
+prak-27-acces-control-list,Router0,Serial2/0,10.10.10.1,30,10.10.10.0/30,,IOS running-config,
+prak-27-acces-control-list,Router1,FastEthernet0/0,192.168.13.1,24,192.168.13.0/24,,IOS running-config,
+prak-27-acces-control-list,Router1,Serial2/0,10.10.10.2,30,10.10.10.0/30,,IOS running-config,
+prak-28-nat,EXT-S1,FastEthernet0,203.0.113.20,28,203.0.113.16/28,203.0.113.17,Saved device port,Static
+prak-28-nat,INT-S1,FastEthernet0,10.0.1.10,24,10.0.1.0/24,10.0.1.1,Saved device port,Static
+prak-28-nat,PC1,FastEthernet0,10.0.2.10,24,10.0.2.0/24,10.0.2.1,Saved device port,Static
+prak-28-nat,PC2,FastEthernet0,10.0.2.11,24,10.0.2.0/24,10.0.2.1,Saved device port,Static
+prak-28-nat,R1,FastEthernet0/0,203.0.113.2,28,203.0.113.0/28,,IOS running-config,
+prak-28-nat,R1,FastEthernet0/1,10.0.1.1,24,10.0.1.0/24,,IOS running-config,
+prak-28-nat,R1,FastEthernet1/0,10.0.2.1,24,10.0.2.0/24,,IOS running-config,
+prak-28-nat,SP1,FastEthernet0/0,203.0.113.1,28,203.0.113.0/28,,IOS running-config,
+prak-28-nat,SP1,FastEthernet0/1,203.0.113.17,28,203.0.113.16/28,,IOS running-config,
+prak14routevlan,R1,FastEthernet0/0,192.168.10.1,24,192.168.10.0/24,,IOS running-config,
+prak14routevlan,R1,Serial2/0,12.12.12.1,30,12.12.12.0/30,,IOS running-config,
+prak14routevlan,R1,Serial3/0,13.13.13.1,30,13.13.13.0/30,,IOS running-config,
+prak14routevlan,R1,Serial6/0,14.14.14.1,30,14.14.14.0/30,,IOS running-config,
+prak14routevlan,R1,Serial7/0,15.15.15.1,30,15.15.15.0/30,,IOS running-config,
+prak14routevlan,R1,Serial8/0,16.16.16.1,30,16.16.16.0/30,,IOS running-config,
+prak14routevlan,R2,FastEthernet0/0,192.168.11.1,24,192.168.11.0/24,,IOS running-config,
+prak14routevlan,R2,FastEthernet1/0,192.168.20.1,24,192.168.20.0/24,,IOS running-config,
+prak14routevlan,R2,Serial2/0,12.12.12.2,30,12.12.12.0/30,,IOS running-config,
+prak14routevlan,R2,Serial3/0,23.23.23.1,30,23.23.23.0/30,,IOS running-config,
+prak14routevlan,R2,Serial6/0,28.28.28.1,30,28.28.28.0/30,,IOS running-config,
+prak14routevlan,R2,Serial7/0,27.27.27.1,30,27.27.27.0/30,,IOS running-config,
+prak14routevlan,R2,Serial8/0,24.24.24.1,30,24.24.24.0/30,,IOS running-config,
+prak14routevlan,R2,Serial9/0,29.29.29.1,30,29.29.29.0/30,,IOS running-config,
+prak14routevlan,R3,FastEthernet0/0,192.168.12.1,24,192.168.12.0/24,,IOS running-config,
+prak14routevlan,R3,Serial2/0,13.13.13.2,30,13.13.13.0/30,,IOS running-config,
+prak14routevlan,R3,Serial3/0,23.23.23.2,30,23.23.23.0/30,,IOS running-config,
+prak14routevlan,R4,FastEthernet0/0,192.168.13.1,24,192.168.13.0/24,,IOS running-config,
+prak14routevlan,R4,Serial2/0,14.14.14.2,30,14.14.14.0/30,,IOS running-config,
+prak14routevlan,R4,Serial3/0,24.24.24.2,30,24.24.24.0/30,,IOS running-config,
+prak14routevlan,R5,FastEthernet0/0,192.168.14.1,24,192.168.14.0/24,,IOS running-config,
+prak14routevlan,R5,Serial2/0,15.15.15.2,30,15.15.15.0/30,,IOS running-config,
+prak14routevlan,R6,FastEthernet0/0,192.168.15.1,24,192.168.15.0/24,,IOS running-config,
+prak14routevlan,R6,Serial2/0,16.16.16.2,30,16.16.16.0/30,,IOS running-config,
+prak14routevlan,R7,FastEthernet0/0,192.168.16.1,24,192.168.16.0/24,,IOS running-config,
+prak14routevlan,R7,Serial2/0,27.27.27.2,30,27.27.27.0/30,,IOS running-config,
+prak14routevlan,R7,Serial3/0,70.70.70.1,30,70.70.70.0/30,,IOS running-config,
+prak14routevlan,R8,FastEthernet0/0,192.168.17.1,24,192.168.17.0/24,,IOS running-config,
+prak14routevlan,R8,Serial2/0,28.28.28.2,30,28.28.28.0/30,,IOS running-config,
+prak14routevlan,R8,Serial3/0,81.81.81.1,30,81.81.81.0/30,,IOS running-config,
+prak14routevlan,R9,FastEthernet0/0,192.168.18.1,24,192.168.18.0/24,,IOS running-config,
+prak14routevlan,R9,FastEthernet1/0,192.168.19.1,24,192.168.19.0/24,,IOS running-config,
+prak14routevlan,R9,Serial2/0,29.29.29.2,30,29.29.29.0/30,,IOS running-config,
+prak14routevlan,R9,Serial3/0,90.90.90.1,30,90.90.90.0/30,,IOS running-config,
+prak14routevlan,R9,Serial6/0,91.91.91.1,30,91.91.91.0/30,,IOS running-config,
+prak14routevlan,R9,Serial7/0,92.92.92.1,30,92.92.92.0/30,,IOS running-config,
+prak14routevlan,R10,FastEthernet0/0,192.168.21.1,24,192.168.21.0/24,,IOS running-config,
+prak14routevlan,R10,Serial2/0,70.70.70.2,30,70.70.70.0/30,,IOS running-config,
+prak14routevlan,R10,Serial3/0,90.90.90.2,30,90.90.90.0/30,,IOS running-config,
+prak14routevlan,R11,FastEthernet0/0,192.168.22.1,24,192.168.22.0/24,,IOS running-config,
+prak14routevlan,R11,Serial2/0,81.81.81.2,30,81.81.81.0/30,,IOS running-config,
+prak14routevlan,R11,Serial3/0,91.91.91.2,30,91.91.91.0/30,,IOS running-config,
+prak14routevlan,R12,FastEthernet0/0,192.168.23.1,24,192.168.23.0/24,,IOS running-config,
+prak14routevlan,R12,FastEthernet1/0,192.168.24.1,24,192.168.24.0/24,,IOS running-config,
+prak14routevlan,R12,Serial2/0,92.92.92.2,30,92.92.92.0/30,,IOS running-config,
+prak14routevlan,R12,Serial3/0,31.31.31.1,30,31.31.31.0/30,,IOS running-config,
+prak14routevlan,R12,Serial9/0,32.32.32.1,30,32.32.32.0/30,,IOS running-config,
+prak14routevlan,R13,FastEthernet0/0,192.168.25.1,24,192.168.25.0/24,,IOS running-config,
+prak14routevlan,R13,Serial2/0,31.31.31.2,30,31.31.31.0/30,,IOS running-config,
+prak14routevlan,R13,Serial3/0,30.30.30.1,30,30.30.30.0/30,,IOS running-config,
+prak14routevlan,R14,FastEthernet0/0,192.168.26.1,24,192.168.26.0/24,,IOS running-config,
+prak14routevlan,R14,Serial2/0,32.32.32.2,30,32.32.32.0/30,,IOS running-config,
+prak14routevlan,Router0,FastEthernet0/0.10,192.168.40.1,24,192.168.40.0/24,,IOS running-config,802.1Q VLAN 10
+prak14routevlan,Router0,FastEthernet0/0.20,192.168.50.1,24,192.168.50.0/24,,IOS running-config,802.1Q VLAN 20
+prak14routevlan,Router0,Serial2/0,30.30.30.2,30,30.30.30.0/30,,IOS running-config,
+prak14routevlan,Wireless Router0,LAN,192.168.11.2,24,192.168.11.0/24,,Saved device settings,
+prak14routevlan,Laptop0,Wireless adapter,,,,192.168.11.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,Laptop1,Wireless adapter,,,,192.168.11.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC0,FastEthernet0,,,,192.168.15.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC1,FastEthernet0,,,,192.168.15.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC2,FastEthernet0,,,,192.168.13.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC3,FastEthernet0,,,,192.168.13.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC4,FastEthernet0,,,,192.168.17.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC5,FastEthernet0,,,,192.168.17.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC6,FastEthernet0,,,,192.168.22.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC7,FastEthernet0,,,,192.168.22.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC8,FastEthernet0,,,,192.168.14.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC9,FastEthernet0,,,,192.168.14.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC10,FastEthernet0,,,,192.168.12.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC11,FastEthernet0,,,,192.168.12.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC12,FastEthernet0,,,,192.168.16.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC13,FastEthernet0,,,,192.168.16.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC14,FastEthernet0,,,,192.168.21.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC15,FastEthernet0,,,,192.168.21.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC16,FastEthernet0,,,,192.168.20.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC17,FastEthernet0,,,,192.168.20.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC18,FastEthernet0,,,,192.168.23.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC19,FastEthernet0,,,,192.168.40.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,PC20,FastEthernet0,,,,192.168.50.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,Server0,FastEthernet0,,,,192.168.18.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,Server1,FastEthernet0,,,,192.168.19.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,Server2,FastEthernet0,,,,192.168.25.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,Server3,FastEthernet0,,,,192.168.26.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,Server4,FastEthernet0,,,,192.168.24.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,Server5,FastEthernet0,,,,192.168.10.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak14routevlan,Wireless Router0,Ethernet 1,,,,,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak-24-inter-vlan,PCAKUNTASI,FastEthernet0,192.168.40.2,24,192.168.40.0/24,192.168.40.1,Saved device port,Static
+prak-24-inter-vlan,PCHR,FastEthernet0,192.168.10.2,24,192.168.10.0/24,192.168.10.1,Saved device port,Static
+prak-24-inter-vlan,PCIT,FastEthernet0,192.168.20.2,24,192.168.20.0/24,192.168.20.1,Saved device port,Static
+prak-24-inter-vlan,PCSALES,FastEthernet0,192.168.30.2,24,192.168.30.0/24,192.168.30.1,Saved device port,Static
+prak-24-inter-vlan,Router0,FastEthernet0/0.10,192.168.10.1,24,192.168.10.0/24,,IOS running-config,802.1Q VLAN 10
+prak-24-inter-vlan,Router0,FastEthernet0/0.20,192.168.20.1,24,192.168.20.0/24,,IOS running-config,802.1Q VLAN 20
+prak-24-inter-vlan,Router0,FastEthernet0/0.30,192.168.30.1,24,192.168.30.0/24,,IOS running-config,802.1Q VLAN 30
+prak-24-inter-vlan,Router0,FastEthernet0/0.40,192.168.40.1,24,192.168.40.0/24,,IOS running-config,802.1Q VLAN 40
+prak-24-inter-vlan-trunking-vtp,PC0,FastEthernet0,192.168.10.2,24,192.168.10.0/24,192.168.10.1,Saved device port,Static
+prak-24-inter-vlan-trunking-vtp,PC1,FastEthernet0,192.168.20.2,24,192.168.20.0/24,192.168.20.1,Saved device port,Static
+prak-24-inter-vlan-trunking-vtp,PC2,FastEthernet0,192.168.30.2,24,192.168.30.0/24,192.168.30.1,Saved device port,Static
+prak-24-inter-vlan-trunking-vtp,PC3,FastEthernet0,192.168.40.2,24,192.168.40.0/24,192.168.40.1,Saved device port,Static
+prak-24-inter-vlan-trunking-vtp,PC4,FastEthernet0,192.168.10.3,24,192.168.10.0/24,192.168.10.1,Saved device port,Static
+prak-24-inter-vlan-trunking-vtp,PC5,FastEthernet0,192.168.20.3,24,192.168.20.0/24,192.168.20.1,Saved device port,Static
+prak-24-inter-vlan-trunking-vtp,Router0,FastEthernet0/0.10,192.168.10.1,24,192.168.10.0/24,,IOS running-config,802.1Q VLAN 10
+prak-24-inter-vlan-trunking-vtp,Router0,FastEthernet0/0.20,192.168.20.1,24,192.168.20.0/24,,IOS running-config,802.1Q VLAN 20
+prak-24-inter-vlan-trunking-vtp,Router0,FastEthernet0/0.30,192.168.30.1,24,192.168.30.0/24,,IOS running-config,802.1Q VLAN 30
+prak-24-inter-vlan-trunking-vtp,Router0,FastEthernet0/0.40,192.168.40.1,24,192.168.40.0/24,,IOS running-config,802.1Q VLAN 40
+prak-24-inter-vlan-trunking-dhcp-server-vtp,Router0,FastEthernet0/0.10,192.168.10.1,24,192.168.10.0/24,,IOS running-config,802.1Q VLAN 10
+prak-24-inter-vlan-trunking-dhcp-server-vtp,Router0,FastEthernet0/0.20,192.168.20.1,24,192.168.20.0/24,,IOS running-config,802.1Q VLAN 20
+prak-24-inter-vlan-trunking-dhcp-server-vtp,Server0,FastEthernet0,192.168.10.2,24,192.168.10.0/24,192.168.10.1,Saved device port,Static
+prak-24-inter-vlan-trunking-dhcp-server-vtp,PC0,FastEthernet0,,,,192.168.10.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak-24-inter-vlan-trunking-dhcp-server-vtp,PC1,FastEthernet0,,,,192.168.20.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak-24-inter-vlan-trunking-dhcp-server-vtp,PC2,FastEthernet0,,,,192.168.20.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak-24-inter-vlan-trunking-dhcp-server-vtp,PC3,FastEthernet0,,,,192.168.10.1,Saved device port,"DHCP enabled, lease absent from snapshot"
+prak13vlan,PC0,FastEthernet0,192.168.10.2,24,192.168.10.0/24,192.168.10.1,Saved device port,Static
+prak13vlan,PC1,FastEthernet0,192.168.20.2,24,192.168.20.0/24,192.168.20.1,Saved device port,Static
+prak13vlan,Router0,FastEthernet0/0.10,192.168.10.1,24,192.168.10.0/24,,IOS running-config,802.1Q VLAN 10
+prak13vlan,Router0,FastEthernet0/0.20,192.168.20.1,24,192.168.20.0/24,,IOS running-config,802.1Q VLAN 20
